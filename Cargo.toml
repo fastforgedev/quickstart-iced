@@ -1,0 +1,11 @@
+[package]
+name = "quickstart-iced"
+version = "0.1.0"
+edition = "2024"
+description = "Quickstart template for building, packaging, and publishing Iced (Rust) apps with Fastforge"
+homepage = "https://fastforge.dev"
+license = "MIT"
+authors = ["Fastforge <team@fastforge.dev>"]
+
+[dependencies]
+iced = "0.14"

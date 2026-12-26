@@ -1,0 +1,8 @@
+project:
+  display_name: Quickstart Iced
+  app_id: dev.fastforge.quickstart-iced
+  description: Quickstart template for building, packaging, and publishing Iced (Rust) apps with Fastforge
+  homepage: https://fastforge.dev
+  icon: assets/icon.png
+  license: MIT
+  maintainer: Fastforge <team@fastforge.dev>
